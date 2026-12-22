@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "applicationId": "dev.mogeosh.intelligence",
-  "versionName": "0.7.4",
-  "versionCode": 30,
+  "versionName": "0.7.5",
+  "versionCode": 31,
   "channel": "dev",
-  "publishedAt": "2026-12-22T17:37:51Z",
+  "publishedAt": "2026-12-22T17:59:02Z",
   "minSdk": 31,
-  "apkUrl": "apk/intelligence-0.7.4-30.apk",
-  "apkSize": 48877613,
-  "sha256": "7a21e4eed892373bad9cd153e00bc1c0ed710b2562374775bbd0ca5c58a36277",
-  "changelog": "## 0.7.4 — 2026-12-22 — Сквозная проверка push → автоустановка в фоне\n\n- Сборка `0.7.4` (`versionCode 30`) для сквозного сценария: push-сигнал при заблокированном экране/фоне → expedited WorkManager → проверка подписанного манифеста → автозагрузка → SHA-256/сертификат → самостоятельная установка PackageInstaller. Функциональность соответствует 0.7.3.",
-  "releaseNotesUrl": "https://github.com/Mogeosh/intelligence-releases/releases/tag/v0.7.4",
+  "apkUrl": "apk/intelligence-0.7.5-31.apk",
+  "apkSize": 48877609,
+  "sha256": "38ef818caa33fc664dec5d791cd8754375f6f73310778d2b1dfa760e94bcda52",
+  "changelog": "## 0.7.5 — 2026-12-22 — Фоновая установка в WorkManager\n\n- Worker больше не отменяет свой CoroutineScope сразу после запуска PackageInstaller: ожидает завершения фоновой установки (или уведомления о необходимости подтверждения) и тем самым сохраняет сессию копирования APK/commit до замены пакета. Событие результата установки сбрасывается перед новым запуском, чтобы не прочитать старое. Сборка `0.7.5` (`versionCode 31`).",
+  "releaseNotesUrl": "https://github.com/Mogeosh/intelligence-releases/releases/tag/v0.7.5",
   "signingCertificateSha256": "640e67736939d9e2f277339152a20ca180c124822f45d23edc80faf73fef398d",
-  "signature": "MEUCIA5Fne+cEhXWMDEgEUwE9gVKXa+z0uprGussVutdF4X3AiEA6cIAEoF9wFfirN0VQpT7E8pPZ3l/yXBjf3IkHz0QJd0="
+  "signature": "MEUCIQCOy4q4eRh5f+d1P0+mc6UUgQFz4fVqyshxh6D/eWX1aQIgaGClvC+EEaUgEbVPjKZmzYPmZ1/jkCn8sWxeD99WhzI="
 }
