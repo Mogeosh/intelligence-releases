@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "applicationId": "dev.mogeosh.intelligence",
-  "versionName": "0.7.2",
-  "versionCode": 28,
+  "versionName": "0.7.3",
+  "versionCode": 29,
   "channel": "dev",
-  "publishedAt": "2026-12-22T17:02:16Z",
+  "publishedAt": "2026-12-22T17:22:02Z",
   "minSdk": 31,
-  "apkUrl": "apk/intelligence-0.7.2-28.apk",
+  "apkUrl": "apk/intelligence-0.7.3-29.apk",
   "apkSize": 48877613,
-  "sha256": "fce05f7d76f8efae4d0441c572ff5d261c18401843a9f38c022fe04a90051c1e",
-  "changelog": "## 0.7.2 — 2026-12-22 — Проверка сквозного автообновления\n\n- Сборка `0.7.2` (`versionCode 28`) используется для сквозной проверки автоматического обновления 0.7.1 → 0.7.2 в фоне и на заблокированном экране: push-событие, WorkManager, автозагрузка, проверка подписи/SHA-256 и самостоятельная установка через PackageInstaller. Функциональность соответствует 0.7.1.",
-  "releaseNotesUrl": "https://github.com/Mogeosh/intelligence-releases/releases/tag/v0.7.2",
+  "sha256": "f33527d8e3df604d1f3ace2482df992bc57ec4c856afd5ceff127ab32ea01828",
+  "changelog": "## 0.7.3 — 2026-12-22 — Исправление разбора SSE push-сигнала\n\n- По спецификации SSE событие без строки `event:` имеет тип `message`; ntfy не добавляет `event: message` для сообщений (только `event: open` при открытии потока). Парсер теперь корректно принимает такой сигнал и запускает проверку подписанного манифеста. Сборка `0.7.3` (`versionCode 29`).",
+  "releaseNotesUrl": "https://github.com/Mogeosh/intelligence-releases/releases/tag/v0.7.3",
   "signingCertificateSha256": "640e67736939d9e2f277339152a20ca180c124822f45d23edc80faf73fef398d",
-  "signature": "MEUCIAQuwLiTrZWIcCs3IWxc23mInqrLJdjtk/XT8MzlIuHPAiEAiurdJmFfLyZzvZI3Fesa2k1gHDt2v1GuIXw8urhgqhw="
+  "signature": "MEYCIQCAGuTPpuia3s4DsEiu+a8lBTmYQNm1ZVMbtrxNKw8UIQIhAPZaD8BdssW0Q8UTf5CGtD0+bWgbEMFmcIgIedBcok8q"
 }
