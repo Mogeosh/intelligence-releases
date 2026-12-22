@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "applicationId": "dev.mogeosh.intelligence",
-  "versionName": "0.7.8",
-  "versionCode": 34,
+  "versionName": "0.7.9",
+  "versionCode": 35,
   "channel": "dev",
-  "publishedAt": "2026-12-22T18:50:33Z",
+  "publishedAt": "2026-12-22T19:02:26Z",
   "minSdk": 31,
-  "apkUrl": "apk/intelligence-0.7.8-34.apk",
+  "apkUrl": "apk/intelligence-0.7.9-35.apk",
   "apkSize": 48877613,
-  "sha256": "926ec14e0b574080f3ade600ace649d45e4db617ac570aa813ff6f4e11aba5eb",
-  "changelog": "## 0.7.8 — 2026-12-22 — Надёжное восстановление сети и повтор фоновых проверок\n\n- Триггер восстановления сети в foreground-службе срабатывает только по `NET_CAPABILITY_INTERNET` + `NET_CAPABILITY_VALIDATED` (а не по первому `onAvailable` до валидации сети), чтобы фоновый WorkManager-чек не уходил впустую.\n- В UI-менеджере проверка после восстановления сети ждёт до 6 с валидации активной сети.\n- `isTransientFailure` теперь считает временными все неизвестные транспортные/DNS/TLS-ошибки (включая английские сообщения платформы); постоянными остаются только явные ошибки целостности/совместимости/подписи/места. Сборка `0.7.8` (`versionCode 34`).",
-  "releaseNotesUrl": "https://github.com/Mogeosh/intelligence-releases/releases/tag/v0.7.8",
+  "sha256": "6d41d74c403b614f98f8e2d125bfa2a3d1ce61db58ceaee083738e2531957d4f",
+  "changelog": "## 0.7.9 — 2026-12-22 — Финальная проверка обновления без push после восстановления сети\n\n- Сборка `0.7.9` (`versionCode 35`) для проверки 0.7.8 → 0.7.9 без push-события: экран заблокирован, приложение в фоне, сеть выключена в момент публикации; издатель публикует манифест с `--skip-push`; после включения сети валидированный `onCapabilitiesChanged` запускает expedited WorkManager, который обнаруживает 35, скачивает и устанавливает. Функциональность соответствует 0.7.8.",
+  "releaseNotesUrl": "https://github.com/Mogeosh/intelligence-releases/releases/tag/v0.7.9",
   "signingCertificateSha256": "640e67736939d9e2f277339152a20ca180c124822f45d23edc80faf73fef398d",
-  "signature": "MEYCIQDP/32IL6W/SXx/PXND14GY2VyGqhOGavnMgr+1mBqkhQIhAI8dX5wSpZYX4UFV9fQUeNWga5+taIzLdxbd8941YGaB"
+  "signature": "MEYCIQCMUxrLJ73mLrdeggYEl06oRT+xLrqHmK6LeXFmacIHfQIhAMXrFfutc8Dfp1n7jR8yEqD378Z3Lmyx1lHPoWP1xnPM"
 }
