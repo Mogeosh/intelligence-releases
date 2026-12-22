@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "applicationId": "dev.mogeosh.intelligence",
-  "versionName": "0.7.10",
-  "versionCode": 36,
+  "versionName": "0.7.11",
+  "versionCode": 37,
   "channel": "dev",
-  "publishedAt": "2026-12-22T19:16:21Z",
+  "publishedAt": "2026-12-22T19:33:28Z",
   "minSdk": 31,
-  "apkUrl": "apk/intelligence-0.7.10-36.apk",
+  "apkUrl": "apk/intelligence-0.7.11-37.apk",
   "apkSize": 48877609,
-  "sha256": "6fec31a56a473a300450ab19c74cf5a6ca2eba110a8021271e93da1f32e37a23",
-  "changelog": "## 0.7.10 — 2026-12-22 — Единственный драйвер фоновой проверки\n\n- При фоне/заблокированном экране UI-коллектор `networkChanges` больше не вызывает `onNetworkAvailable` (только при видимой Activity): восстановление сети в фоне обрабатывает единственный драйвер — foreground-служба → WorkManager. Это устраняет дублирующие параллельные проверки/загрузки двумя экземплярами `UpdateManager` (UI и Worker) при погашенном экране. Сборка `0.7.10` (`versionCode 36`).",
-  "releaseNotesUrl": "https://github.com/Mogeosh/intelligence-releases/releases/tag/v0.7.10",
+  "sha256": "da0613b6963d12f931a1b9ef01d6a30c6ab2c6e601bce8b03d64baf421c7778f",
+  "changelog": "## 0.7.11 — 2026-12-22 — Финальная проверка без push (единственный фоновый драйвер)\n\n- Сборка `0.7.11` (`versionCode 37`) проверяет 0.7.10 → 0.7.11 без push при заблокированном экране/фоне и отсутствии сети на момент публикации (`--skip-push`): после восстановления сети валидированный callback foreground-службы запускает единственный expedited WorkManager (UI-коллектор отключён при невидимой Activity), который обнаруживает манифест 37, скачивает и устанавливает без дублирующих загрузок. Функциональность соответствует 0.7.10.",
+  "releaseNotesUrl": "https://github.com/Mogeosh/intelligence-releases/releases/tag/v0.7.11",
   "signingCertificateSha256": "640e67736939d9e2f277339152a20ca180c124822f45d23edc80faf73fef398d",
-  "signature": "MEQCIEkiQ7lk75c8oGJq9s550Ucs1T3vVmJzlGMfl+v7KwGYAiA1pELYQF5VG6l7qn3nQUn50osWCt8CNZM9c86JHaSudg=="
+  "signature": "MEUCIEnhmsqQc7OIxh7rJDbAGjDaKQsDwBx3PlKg8Qw6HT0LAiEA3o2EW1faC9Je+ezPqHUuXZynCZRj2c+yP4i9/94vE7M="
 }
