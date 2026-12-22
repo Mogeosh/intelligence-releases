@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "applicationId": "dev.mogeosh.intelligence",
-  "versionName": "0.7.6",
-  "versionCode": 32,
+  "versionName": "0.7.7",
+  "versionCode": 33,
   "channel": "dev",
-  "publishedAt": "2026-12-22T18:18:48Z",
+  "publishedAt": "2026-12-22T18:37:27Z",
   "minSdk": 31,
-  "apkUrl": "apk/intelligence-0.7.6-32.apk",
+  "apkUrl": "apk/intelligence-0.7.7-33.apk",
   "apkSize": 48877613,
-  "sha256": "ce885b35743499b84e96bb977e659bc3dee65b52525b7143db64da95ce2c10b2",
-  "changelog": "## 0.7.6 — 2026-12-22 — Сквозная проверка фоновой автоустановки (push → WorkManager)\n\n- Сборка `0.7.6` (`versionCode 32`) для сквозного сценария 0.7.5 → 0.7.6 при заблокированном экране: push-сигнал при активном foreground-сервисе → expedited WorkManager (UI не видим) → проверка подписанного манифеста → автозагрузка → SHA-256/сертификат → PackageInstaller и удержание scope до результата. Функциональность соответствует 0.7.5.",
-  "releaseNotesUrl": "https://github.com/Mogeosh/intelligence-releases/releases/tag/v0.7.6",
+  "sha256": "f6c9bc28032a4fe0b0678e38c7dfb24df8ccb20d55bac6a4ffb07ebb48df2e56",
+  "changelog": "## 0.7.7 — 2026-12-22 — Проверка обновления без push-инфраструктуры\n\n- Сборка `0.7.7` (`versionCode 33`) для сценария без push: устройство находится в фоне с заблокированным экраном и без сети на момент публикации; издатель не отправляет push-событие (`--skip-push`); после восстановления сети foreground-служба получает `onAvailable` и запускает expedited WorkManager, который обнаруживает подписанный манифест, скачивает и устанавливает обновление. Функциональность соответствует 0.7.6.",
+  "releaseNotesUrl": "https://github.com/Mogeosh/intelligence-releases/releases/tag/v0.7.7",
   "signingCertificateSha256": "640e67736939d9e2f277339152a20ca180c124822f45d23edc80faf73fef398d",
-  "signature": "MEUCIHMTOoTZpAEjfWKSUtqPAUJ/KngigcOxrmuSgInWbVcjAiEAlgxaP/fg/Puw1oGZSsYDZZ7y8ZmYmebXKuXqUEvxNck="
+  "signature": "MEYCIQDCAWl/k5f+CCfQEB7YzyqvnfdS1r7cMD3P3goO2UY2XgIhAMrSut78+Hw0bMWiBVlr0OMsS0edqguELu3IJct90Uj/"
 }
