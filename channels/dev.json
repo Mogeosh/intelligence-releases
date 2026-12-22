@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "applicationId": "dev.mogeosh.intelligence",
-  "versionName": "0.6.1",
-  "versionCode": 25,
+  "versionName": "0.7.0",
+  "versionCode": 26,
   "channel": "dev",
-  "publishedAt": "2026-12-22T14:17:39Z",
+  "publishedAt": "2026-12-22T16:22:14Z",
   "minSdk": 31,
-  "apkUrl": "apk/intelligence-0.6.1-25.apk",
-  "apkSize": 48795337,
-  "sha256": "35a1e0e66d2aa40e18a49f5d164a57d67b4436e42d9ffb4e22ccfc269a58addd",
-  "changelog": "## 0.6.1 — 2026-12-22 — Статус успешной установки обновления\n\n- После успешной системной установки обновления состояние переходит в «Актуально», а готовый APK и предложение обновления очищаются. Экран больше не остаётся в состоянии «Установка» с просьбой подтвердить системное окно.\n- Исправление входит в сборку `0.6.1` (`versionCode 25`), совместимую с 0.5.4 (`23`) и 0.6.0 (`24`).",
-  "releaseNotesUrl": "https://github.com/Mogeosh/intelligence-releases/releases/tag/v0.6.1",
+  "apkUrl": "apk/intelligence-0.7.0-26.apk",
+  "apkSize": 48861229,
+  "sha256": "a2dc06ecc93abee7a0e7e598e86e501c511f486a6b2aa723b15926de493af8c4",
+  "changelog": "## 0.7.0 — 2026-12-22 — Автоматические OTA-обновления\n\n- Обнаружение: проверка при запуске, возвращении в приложение и восстановлении сети; на переднем плане каждые 45 с с HTTP ETag; фоновая периодическая проверка WorkManager каждые 15 минут (минимальный допустимый интервал, flex 5 минут).\n- Событийный push-сигнал: публичная тема ntfy (HTTPS/SSE) без Google Play Services и без аккаунта; сообщение отправляется только после того, как APK и подписанный манифест реально опубликованы и доступны по обоим публичным адресам. Сигнал — только повод проверить подписанный манифест; работает и без push (опрос/WorkManager).\n- Автоматическая загрузка: при включённом автообновлении новая совместимая версия скачивается сразу после обнаружения; сохранены докачка Range, проверка свободного места, Wi-Fi-only, отмена, прогресс, проверки SHA-256, сертификата и подписи издателя.\n- Автоматическая установка: PackageInstaller.Session, `REQUEST_INSTALL_PACKAGES`, `UPDATE_PACKAGES_WITHOUT_USER_ACTION`, `setRequireUserAction(USER_ACTION_NOT_REQUIRED)` для Android 12+ (targetSdk 35), обработка `STATUS_PENDING_USER_ACTION` (уведомление с действием подтверждения), `STATUS_SUCCESS` и всех статусов ошибок. Без root, ADB, Accessibility и обходов системной безопасности.\n- Безопасное время: перед установкой сохраняются черновики, зашифрованное состояние и идентификаторы активной сессии/задачи; при генерации, отправке сообщения или другой критической операции установка откладывается и автоматически возобновляется после завершения. `MY_PACKAGE_REPLACED` фиксирует результат, очищает состояние и восстанавливает фоновые задачи.\n- Настройки: автоматическое обнаружение/загрузка/установка, Wi-Fi-only, выбор канала, история и результат последнего обновления; одноразовое предложение включить полностью автоматический режим с запросом системных разрешений. Выбор пользователя сохраняется при обновлениях.\n- Сборка `0.7.0` (`versionCode 26`) совместима с установленными 0.5.4 (`23`), 0.6.0 (`24`) и 0.6.1 (`25`) по applicationId и сертификату подписи.",
+  "releaseNotesUrl": "https://github.com/Mogeosh/intelligence-releases/releases/tag/v0.7.0",
   "signingCertificateSha256": "640e67736939d9e2f277339152a20ca180c124822f45d23edc80faf73fef398d",
-  "signature": "MEQCIFp4pMFlVfCgANFgWxsrSIDdJFn1pNNeU4w6wY+eRaSlAiAv8nsNqW4Jp5HOWK5+pstVLVBxGsiG4jU+8uTbMKBa6A=="
+  "signature": "MEUCIQDmgKiYW5AOvG7E0fyRtpKDP6ZmLqcCowvv/ZLyFsuQHAIgUhpRl0eMZqDDFg4KRkvbJZwNq42G5NW3qGrlTKxjlmA="
 }
