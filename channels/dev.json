@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "applicationId": "dev.mogeosh.intelligence",
-  "versionName": "0.7.1",
-  "versionCode": 27,
+  "versionName": "0.7.2",
+  "versionCode": 28,
   "channel": "dev",
-  "publishedAt": "2026-12-22T16:47:48Z",
+  "publishedAt": "2026-12-22T17:02:16Z",
   "minSdk": 31,
-  "apkUrl": "apk/intelligence-0.7.1-27.apk",
+  "apkUrl": "apk/intelligence-0.7.2-28.apk",
   "apkSize": 48877613,
-  "sha256": "ed50a832e1508ccb62a73ea1f5d8efc5ca560c85e7221328d614e4f05cb426fb",
-  "changelog": "## 0.7.1 — 2026-12-22 — Устойчивость фонового push и восстановления сети\n\n- В фоновом/заблокированном состоянии push-сигнал обрабатывается только через WorkManager (без дублирования с UI-менеджером); при восстановлении сети foreground-служба также инициирует expedited-проверку.\n- Документация дополнена, исправлена опечатка. Сборка `0.7.1` (`versionCode 27`) предназначена для проверки автоматического обновления 0.7.0 → 0.7.1.",
-  "releaseNotesUrl": "https://github.com/Mogeosh/intelligence-releases/releases/tag/v0.7.1",
+  "sha256": "fce05f7d76f8efae4d0441c572ff5d261c18401843a9f38c022fe04a90051c1e",
+  "changelog": "## 0.7.2 — 2026-12-22 — Проверка сквозного автообновления\n\n- Сборка `0.7.2` (`versionCode 28`) используется для сквозной проверки автоматического обновления 0.7.1 → 0.7.2 в фоне и на заблокированном экране: push-событие, WorkManager, автозагрузка, проверка подписи/SHA-256 и самостоятельная установка через PackageInstaller. Функциональность соответствует 0.7.1.",
+  "releaseNotesUrl": "https://github.com/Mogeosh/intelligence-releases/releases/tag/v0.7.2",
   "signingCertificateSha256": "640e67736939d9e2f277339152a20ca180c124822f45d23edc80faf73fef398d",
-  "signature": "MEUCIHrmrQuDMMAM53N/bSrUsXY42rwaRxdSlq3Bm+WLyQSEAiEAvGoaIgDMjngVxbr6atYzRYnldqITNDAbDqsQAVY/WYc="
+  "signature": "MEUCIAQuwLiTrZWIcCs3IWxc23mInqrLJdjtk/XT8MzlIuHPAiEAiurdJmFfLyZzvZI3Fesa2k1gHDt2v1GuIXw8urhgqhw="
 }
