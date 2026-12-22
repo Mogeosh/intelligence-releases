@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "applicationId": "dev.mogeosh.intelligence",
-  "versionName": "0.7.9",
-  "versionCode": 35,
+  "versionName": "0.7.10",
+  "versionCode": 36,
   "channel": "dev",
-  "publishedAt": "2026-12-22T19:02:26Z",
+  "publishedAt": "2026-12-22T19:16:21Z",
   "minSdk": 31,
-  "apkUrl": "apk/intelligence-0.7.9-35.apk",
-  "apkSize": 48877613,
-  "sha256": "6d41d74c403b614f98f8e2d125bfa2a3d1ce61db58ceaee083738e2531957d4f",
-  "changelog": "## 0.7.9 — 2026-12-22 — Финальная проверка обновления без push после восстановления сети\n\n- Сборка `0.7.9` (`versionCode 35`) для проверки 0.7.8 → 0.7.9 без push-события: экран заблокирован, приложение в фоне, сеть выключена в момент публикации; издатель публикует манифест с `--skip-push`; после включения сети валидированный `onCapabilitiesChanged` запускает expedited WorkManager, который обнаруживает 35, скачивает и устанавливает. Функциональность соответствует 0.7.8.",
-  "releaseNotesUrl": "https://github.com/Mogeosh/intelligence-releases/releases/tag/v0.7.9",
+  "apkUrl": "apk/intelligence-0.7.10-36.apk",
+  "apkSize": 48877609,
+  "sha256": "6fec31a56a473a300450ab19c74cf5a6ca2eba110a8021271e93da1f32e37a23",
+  "changelog": "## 0.7.10 — 2026-12-22 — Единственный драйвер фоновой проверки\n\n- При фоне/заблокированном экране UI-коллектор `networkChanges` больше не вызывает `onNetworkAvailable` (только при видимой Activity): восстановление сети в фоне обрабатывает единственный драйвер — foreground-служба → WorkManager. Это устраняет дублирующие параллельные проверки/загрузки двумя экземплярами `UpdateManager` (UI и Worker) при погашенном экране. Сборка `0.7.10` (`versionCode 36`).",
+  "releaseNotesUrl": "https://github.com/Mogeosh/intelligence-releases/releases/tag/v0.7.10",
   "signingCertificateSha256": "640e67736939d9e2f277339152a20ca180c124822f45d23edc80faf73fef398d",
-  "signature": "MEYCIQCMUxrLJ73mLrdeggYEl06oRT+xLrqHmK6LeXFmacIHfQIhAMXrFfutc8Dfp1n7jR8yEqD378Z3Lmyx1lHPoWP1xnPM"
+  "signature": "MEQCIEkiQ7lk75c8oGJq9s550Ucs1T3vVmJzlGMfl+v7KwGYAiA1pELYQF5VG6l7qn3nQUn50osWCt8CNZM9c86JHaSudg=="
 }
