@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "applicationId": "dev.mogeosh.intelligence",
-  "versionName": "0.7.7",
-  "versionCode": 33,
+  "versionName": "0.7.8",
+  "versionCode": 34,
   "channel": "dev",
-  "publishedAt": "2026-12-22T18:37:27Z",
+  "publishedAt": "2026-12-22T18:50:33Z",
   "minSdk": 31,
-  "apkUrl": "apk/intelligence-0.7.7-33.apk",
+  "apkUrl": "apk/intelligence-0.7.8-34.apk",
   "apkSize": 48877613,
-  "sha256": "f6c9bc28032a4fe0b0678e38c7dfb24df8ccb20d55bac6a4ffb07ebb48df2e56",
-  "changelog": "## 0.7.7 — 2026-12-22 — Проверка обновления без push-инфраструктуры\n\n- Сборка `0.7.7` (`versionCode 33`) для сценария без push: устройство находится в фоне с заблокированным экраном и без сети на момент публикации; издатель не отправляет push-событие (`--skip-push`); после восстановления сети foreground-служба получает `onAvailable` и запускает expedited WorkManager, который обнаруживает подписанный манифест, скачивает и устанавливает обновление. Функциональность соответствует 0.7.6.",
-  "releaseNotesUrl": "https://github.com/Mogeosh/intelligence-releases/releases/tag/v0.7.7",
+  "sha256": "926ec14e0b574080f3ade600ace649d45e4db617ac570aa813ff6f4e11aba5eb",
+  "changelog": "## 0.7.8 — 2026-12-22 — Надёжное восстановление сети и повтор фоновых проверок\n\n- Триггер восстановления сети в foreground-службе срабатывает только по `NET_CAPABILITY_INTERNET` + `NET_CAPABILITY_VALIDATED` (а не по первому `onAvailable` до валидации сети), чтобы фоновый WorkManager-чек не уходил впустую.\n- В UI-менеджере проверка после восстановления сети ждёт до 6 с валидации активной сети.\n- `isTransientFailure` теперь считает временными все неизвестные транспортные/DNS/TLS-ошибки (включая английские сообщения платформы); постоянными остаются только явные ошибки целостности/совместимости/подписи/места. Сборка `0.7.8` (`versionCode 34`).",
+  "releaseNotesUrl": "https://github.com/Mogeosh/intelligence-releases/releases/tag/v0.7.8",
   "signingCertificateSha256": "640e67736939d9e2f277339152a20ca180c124822f45d23edc80faf73fef398d",
-  "signature": "MEYCIQDCAWl/k5f+CCfQEB7YzyqvnfdS1r7cMD3P3goO2UY2XgIhAMrSut78+Hw0bMWiBVlr0OMsS0edqguELu3IJct90Uj/"
+  "signature": "MEYCIQDP/32IL6W/SXx/PXND14GY2VyGqhOGavnMgr+1mBqkhQIhAI8dX5wSpZYX4UFV9fQUeNWga5+taIzLdxbd8941YGaB"
 }
