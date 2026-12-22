@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "applicationId": "dev.mogeosh.intelligence",
-  "versionName": "0.7.3",
-  "versionCode": 29,
+  "versionName": "0.7.4",
+  "versionCode": 30,
   "channel": "dev",
-  "publishedAt": "2026-12-22T17:22:02Z",
+  "publishedAt": "2026-12-22T17:37:51Z",
   "minSdk": 31,
-  "apkUrl": "apk/intelligence-0.7.3-29.apk",
+  "apkUrl": "apk/intelligence-0.7.4-30.apk",
   "apkSize": 48877613,
-  "sha256": "f33527d8e3df604d1f3ace2482df992bc57ec4c856afd5ceff127ab32ea01828",
-  "changelog": "## 0.7.3 — 2026-12-22 — Исправление разбора SSE push-сигнала\n\n- По спецификации SSE событие без строки `event:` имеет тип `message`; ntfy не добавляет `event: message` для сообщений (только `event: open` при открытии потока). Парсер теперь корректно принимает такой сигнал и запускает проверку подписанного манифеста. Сборка `0.7.3` (`versionCode 29`).",
-  "releaseNotesUrl": "https://github.com/Mogeosh/intelligence-releases/releases/tag/v0.7.3",
+  "sha256": "7a21e4eed892373bad9cd153e00bc1c0ed710b2562374775bbd0ca5c58a36277",
+  "changelog": "## 0.7.4 — 2026-12-22 — Сквозная проверка push → автоустановка в фоне\n\n- Сборка `0.7.4` (`versionCode 30`) для сквозного сценария: push-сигнал при заблокированном экране/фоне → expedited WorkManager → проверка подписанного манифеста → автозагрузка → SHA-256/сертификат → самостоятельная установка PackageInstaller. Функциональность соответствует 0.7.3.",
+  "releaseNotesUrl": "https://github.com/Mogeosh/intelligence-releases/releases/tag/v0.7.4",
   "signingCertificateSha256": "640e67736939d9e2f277339152a20ca180c124822f45d23edc80faf73fef398d",
-  "signature": "MEYCIQCAGuTPpuia3s4DsEiu+a8lBTmYQNm1ZVMbtrxNKw8UIQIhAPZaD8BdssW0Q8UTf5CGtD0+bWgbEMFmcIgIedBcok8q"
+  "signature": "MEUCIA5Fne+cEhXWMDEgEUwE9gVKXa+z0uprGussVutdF4X3AiEA6cIAEoF9wFfirN0VQpT7E8pPZ3l/yXBjf3IkHz0QJd0="
 }
