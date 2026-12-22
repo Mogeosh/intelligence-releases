@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "applicationId": "dev.mogeosh.intelligence",
-  "versionName": "0.6.0",
-  "versionCode": 24,
+  "versionName": "0.6.1",
+  "versionCode": 25,
   "channel": "dev",
-  "publishedAt": "2026-12-22T13:38:38Z",
+  "publishedAt": "2026-12-22T14:17:39Z",
   "minSdk": 31,
-  "apkUrl": "apk/intelligence-0.6.0-24.apk",
-  "apkSize": 48795341,
-  "sha256": "4019221f4ad0c6dfab89dc3294430c87e94e75579d0f042cc3180c60056ac8fb",
-  "changelog": "## 0.6.0 — 2026-12-22 — Soft Black & Gold, опциональный AMOLED и информационное состояние канала\n\n- Новая установка по умолчанию получает Soft Black & Gold: фон `#101010`, поверхности `#181818/#222222/#2C2C2C`, текст `#E8E8E8/#A3A3A3`, фирменное золото `#D4AF37`. Абсолютный чёрный `#000000` сохранён отдельным пресетом «AMOLED · золото». Spectrum сохранён; адаптированы системные панели, BrandIdentity, splash-exit, док, настройки, стекло, переключатели, диалоги и поля ввода.\n- Существующие настройки не перезаписываются. Для мигрировавших светлых тем с сохранённым тёмным фоном применяется render-guard читаемости без изменения prefs; проверено обновление поверх настроенной 0.5.4.\n- Обновления: неопубликованный канал — отдельное информационное состояние «Канал не опубликован», а не ошибка. Время последней попытки проверки сохраняется и показывается даже после неуспешной проверки; время последней успешной проверки показывается отдельно.\n- Сборка `0.6.0` (`versionCode 24`) совместима с установленными 0.5.4 (`23`) по applicationId и сертификату подписи; установка выполняется через системный PackageInstaller без удаления данных.",
-  "releaseNotesUrl": "https://github.com/Mogeosh/intelligence-releases/releases/tag/v0.6.0",
+  "apkUrl": "apk/intelligence-0.6.1-25.apk",
+  "apkSize": 48795337,
+  "sha256": "35a1e0e66d2aa40e18a49f5d164a57d67b4436e42d9ffb4e22ccfc269a58addd",
+  "changelog": "## 0.6.1 — 2026-12-22 — Статус успешной установки обновления\n\n- После успешной системной установки обновления состояние переходит в «Актуально», а готовый APK и предложение обновления очищаются. Экран больше не остаётся в состоянии «Установка» с просьбой подтвердить системное окно.\n- Исправление входит в сборку `0.6.1` (`versionCode 25`), совместимую с 0.5.4 (`23`) и 0.6.0 (`24`).",
+  "releaseNotesUrl": "https://github.com/Mogeosh/intelligence-releases/releases/tag/v0.6.1",
   "signingCertificateSha256": "640e67736939d9e2f277339152a20ca180c124822f45d23edc80faf73fef398d",
-  "signature": "MEYCIQCThMs5HHYyJh+KEnI9Pfbp5tRyl6sTrmBqrKv991dKOwIhAPp2pybmAJqGc6A5MMpSYEaIaSb96AoMz/sf6GWLIKOH"
+  "signature": "MEQCIFp4pMFlVfCgANFgWxsrSIDdJFn1pNNeU4w6wY+eRaSlAiAv8nsNqW4Jp5HOWK5+pstVLVBxGsiG4jU+8uTbMKBa6A=="
 }
