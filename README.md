@@ -19,8 +19,9 @@
 3. На компьютере с Hermes Agent запустите утилиту сопряжения `tools/pairing/hermes_pair.py`
    (входит в комплект поставки рядом с приложением) и отсканируйте QR-код, либо подключитесь вручную.
 4. Обновления работают без Hermes, без GitHub-аккаунта и без локальной сети: приложение само
-   проверяет `https://mogeosh.github.io/intelligence-releases/channels/<канал>.json`
-   (резервный адрес — `https://raw.githubusercontent.com/Mogeosh/intelligence-releases/main/...`).
+   проверяет `https://raw.githubusercontent.com/Mogeosh/intelligence-releases/main/channels/<канал>.json`
+   (резервный адрес — `https://mogeosh.github.io/intelligence-releases/channels/<канал>.json`; raw обновляется
+   сразу, а CDN GitHub Pages может отдавать предыдущий манифест ещё несколько минут).
    Автообновление можно включить одним разом в «Настройки → Обновления»; проверка идёт при
    запуске/возврате/сети, каждые 45 с на переднем плане (ETag) и через WorkManager 15 минут в фоне.
 
