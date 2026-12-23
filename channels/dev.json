@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "applicationId": "dev.mogeosh.intelligence",
-  "versionName": "0.8.0",
-  "versionCode": 39,
+  "versionName": "0.9.0",
+  "versionCode": 40,
   "channel": "dev",
-  "publishedAt": "2026-12-22T20:33:00Z",
+  "publishedAt": "2026-12-23T01:08:38Z",
   "minSdk": 31,
-  "apkUrl": "apk/intelligence-0.8.0-39.apk",
-  "apkSize": 48910381,
-  "sha256": "e499eb6a2cc7b185e3e8e2bfc8a311d8de7c864531e9c720e140f66f68b5ec5c",
-  "changelog": "## 0.8.0 — 2026-12-22 — Независимое оформление, AccentConfig и Adaptive Ambient\n\n- Персонализация разделена на независимые сохраняемые параметры: `themeMode` (System/Light/Dark), `appearanceStyle` (Spectrum/AMOLED/Soft Black), `accent`, `background`, `glass`, `motion`. Переключение любого параметра меняет только его; пользовательские фон, стекло, анимации и акценты сохраняются.\n- Ровно три оформления без цветовых пресетов-двойников: Spectrum (исходная многослойная идентичность), AMOLED (чистый чёрный в тёмном режиме), Soft Black (#101010, тональная иерархия поверхностей). Отдельные палитры Black&Gold/AMOLED Gold/Graphite и др. удалены из UI; их фактические цвета перенесены в AccentConfig или миграцию Custom.\n- Единая библиотека акцентов: Gold, Iris, Mint, Rose, Graphite, Material You, Custom (HSV/HEX-редактор с сохранением). Пресеты меняют только `AccentConfig`; Custom-пара сохраняется при переключении пресетов. Contrast-safe семантические роли вычисляются из выбранного seed с сохранением оттенка и без изменения сохранённого цвета; seed остаётся точным в `ResolvedSpectrum.accentPrimary`.\n- Adaptive Ambient вычисляет базовый слой и три мягких световых области из акцентов, оформления и полярности темы; плавно интерполирует цвета (720 мс), движется по 42-секундному циклу, отключает свечение (в т.ч. полностью на AMOLED), уважает Reduce Motion/настройку движения, останавливает кадры при ON_STOP и служит единственным источником для Haze backdrop blur. Пользовательские фото и ручные градиенты не перекрашиваются.\n- Выбор оформления — общий Liquid Glass segmented control `Spectrum | AMOLED | Soft Black` на той же физике `LiquidTrack/TabMotion`, что тема и док: линза следует за пальцем, деформируется по скорости, примагничивается к позиции и даёт тактильный отклик при пересечении границ. Обычный tap, semantics/Tab, RTL и отключение движения сохранены.\n- Терминология: русские заголовки разделов, единые английские названия вариантов; сводка «Soft Black · Dark · Gold» вместо смешанных составных пресетов.\n- Атомарная однократная миграция legacy-ключей `appearance` (тема, палитра, акценты, фон, glass/motion и интерфейс) в v2-ключи одним `commit()`; старые ключи не удаляются. Чистая установка: Soft Black, Dark, Gold и Adaptive Ambient. Сборка `0.8.0` (`versionCode 39`).",
-  "releaseNotesUrl": "https://github.com/Mogeosh/intelligence-releases/releases/tag/v0.8.0",
+  "apkUrl": "apk/intelligence-0.9.0-40.apk",
+  "apkSize": 48943149,
+  "sha256": "60be9d144684e45b95de870599a0a8055fb6d8fc397394dcb07bf2f69e9aeed6",
+  "changelog": "## 0.9.0 — 2026-12-23 — MOGEOSH Connect: Companion, QR-сопряжение и защищённый LAN\n- Добавлен MOGEOSH Connect v2: MOGEOSH Companion для Windows (трей, локальная панель, QR, подтверждение с SAS, доверенные устройства и отзыв), одноразовый QR без API-ключа Hermes, пиннинг SPKI server leaf, ECDSA P-256 ключ AndroidKeyStore и mTLS-сертификат устройства, прокси с allowlist и скоупами.\n- Android: экран MOGEOSH Connect со списком доверенных компьютеров, сохранены ручное подключение и существующие серверы/данные.\n- OTA: автоматическая установка всегда запрашивает USER_ACTION_NOT_REQUIRED (API 31+), на API 34+ запрашивает update ownership; STATUS_PENDING_USER_ACTION обрабатывается без повторных уведомлений; переключатели обнаружения/скачивания/установки остаются независимыми.\n- Ограничения этапа: LAN и ручное прямое подключение; P2P/TURN/публичный relay и сквозная проверка Silent OTA на физическом Android 17 требуют следующих этапов.\n\n# CHANGELOG.md — история изменений MOGEOSH Intelligence\n\nФормат: версия — дата — основные изменения. Подробные отчёты прошлых версий — в `docs/`.",
+  "releaseNotesUrl": "https://github.com/Mogeosh/intelligence-releases/releases/tag/v0.9.0",
   "signingCertificateSha256": "640e67736939d9e2f277339152a20ca180c124822f45d23edc80faf73fef398d",
-  "signature": "MEYCIQCJvqJc/SYXlletRpVlJlUEXHzf+9Sk/IYsshF+szGagAIhAInqh1FVrmfp3vXmOehcgbZFyt/0quA4aQIQQzu9+pYe"
+  "signature": "MEUCIQDXr2LGmyJ/Mhdpd/kVAxyOtshAG1mEVjbvQwa+NYKEAwIgUMqs204DdLxG1LJFr7AmMAogJ7JrjHKt/MeCgbOH1f0="
 }
