@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "applicationId": "dev.mogeosh.intelligence",
-  "versionName": "0.9.1",
-  "versionCode": 41,
+  "versionName": "0.9.2",
+  "versionCode": 42,
   "channel": "dev",
-  "publishedAt": "2026-12-23T04:26:18Z",
+  "publishedAt": "2026-12-23T16:25:50Z",
   "minSdk": 31,
-  "apkUrl": "apk/intelligence-0.9.1-41.apk",
-  "apkSize": 49886132,
-  "sha256": "e42c004dfd682c191f0e44bf5639085090f5359167e3c7f8f1337ad2cb698f21",
-  "changelog": "## 0.9.1 — 2026-12-23 — MOGEOSH Connect: мультиплексированный relay и автопродление грантов\n- Android: транспорт Relay переведён на OkHttp WebSocket (TLS, ping/pong, close handshake) и yamux-мультиплексирование; один WSS на профиль, независимые потоки с окнами 256 KiB и backpressure.\n- Автоматическое продление короткоживущих relay-грантов по ключу устройства AndroidKeyStore (challenge-response), без зависимости от старого гранта; исправлено восстановление mTLS-идентичности после холодного перезапуска.\n- Relay/Companion: `-state-file` для персистентности доверенных ключей и грантов, переживание перезапуска relay; revoke удаляет грант и устройство, отозванное устройство не может продлиться.\n- Проверено локально: 6 параллельных API-запросов через один WSS, холодный перезапуск, рестарт relay, истечение гранта и отзыв; production relay развёрнут на VDS с TLS Let's Encrypt.\n- Ограничения: удалённое сопряжение через Telegram, автоматическая настройка Companion без CLI, WebRTC/coturn, автовыбор LAN→P2P→TURN→WSS и реальный SSE-тест ещё не реализованы.",
-  "releaseNotesUrl": "https://github.com/Mogeosh/intelligence-releases/releases/tag/v0.9.1",
+  "apkUrl": "apk/intelligence-0.9.2-42.apk",
+  "apkSize": 49902660,
+  "sha256": "14e101af6709ee092b29c07c049d10f2c25665378de5b0598fbf030fd9ca17ca",
+  "changelog": "## 0.9.2 — 2026-12-23 — MOGEOSH Connect: бесшовное подключение\n- Companion: постоянная ссылка на Telegram-бота (без секрета), статус удалённого WSS-соединения в панели, автоматический запуск из трея и автозапуск.\n- Telegram: меню команд и кнопки /connect, /pending, /devices, /status; приглашение можно обновить одной кнопкой; долгоживущая ссылка запускает сценарий, но не даёт доступа к Hermes.\n- Android: новые способы подключения — через Telegram, поиск рядом, QR/галерея и ввод кода; понятные сообщения об истечении приглашения.\n- Сохранены mTLS, Android Keystore, SAS-подтверждение владельцем, TTL и защита от replay; автоматическое переподключение и продление relay-грантов без повторного сопряжения.",
+  "releaseNotesUrl": "https://github.com/Mogeosh/intelligence-releases/releases/tag/v0.9.2",
   "signingCertificateSha256": "640e67736939d9e2f277339152a20ca180c124822f45d23edc80faf73fef398d",
-  "signature": "MEQCIFPNGbViEDyv5vsQJZOz/S8PgbdF6BspiXTTEU5OvhaMAiBYjAcVAKkKHBAQc0AdbM/tTh66gQBV4pHTmtcctGNWIg=="
+  "signature": "MEUCICG50mcIUOjVn2thBSXL2kAEwcxQCvScMX7qkJMi9Jg1AiEA98wlQ/zjElzc0ea7F3hyHBew+Czeia2edQAQ+j6pH9I="
 }
