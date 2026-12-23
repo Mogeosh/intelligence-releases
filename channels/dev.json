@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "applicationId": "dev.mogeosh.intelligence",
-  "versionName": "0.9.0",
-  "versionCode": 40,
+  "versionName": "0.9.1",
+  "versionCode": 41,
   "channel": "dev",
-  "publishedAt": "2026-12-23T01:08:38Z",
+  "publishedAt": "2026-12-23T04:26:18Z",
   "minSdk": 31,
-  "apkUrl": "apk/intelligence-0.9.0-40.apk",
-  "apkSize": 48943149,
-  "sha256": "60be9d144684e45b95de870599a0a8055fb6d8fc397394dcb07bf2f69e9aeed6",
-  "changelog": "## 0.9.0 — 2026-12-23 — MOGEOSH Connect: Companion, QR-сопряжение и защищённый LAN\n- Добавлен MOGEOSH Connect v2: MOGEOSH Companion для Windows (трей, локальная панель, QR, подтверждение с SAS, доверенные устройства и отзыв), одноразовый QR без API-ключа Hermes, пиннинг SPKI server leaf, ECDSA P-256 ключ AndroidKeyStore и mTLS-сертификат устройства, прокси с allowlist и скоупами.\n- Android: экран MOGEOSH Connect со списком доверенных компьютеров, сохранены ручное подключение и существующие серверы/данные.\n- OTA: автоматическая установка всегда запрашивает USER_ACTION_NOT_REQUIRED (API 31+), на API 34+ запрашивает update ownership; STATUS_PENDING_USER_ACTION обрабатывается без повторных уведомлений; переключатели обнаружения/скачивания/установки остаются независимыми.\n- Ограничения этапа: LAN и ручное прямое подключение; P2P/TURN/публичный relay и сквозная проверка Silent OTA на физическом Android 17 требуют следующих этапов.\n\n# CHANGELOG.md — история изменений MOGEOSH Intelligence\n\nФормат: версия — дата — основные изменения. Подробные отчёты прошлых версий — в `docs/`.",
-  "releaseNotesUrl": "https://github.com/Mogeosh/intelligence-releases/releases/tag/v0.9.0",
+  "apkUrl": "apk/intelligence-0.9.1-41.apk",
+  "apkSize": 49886132,
+  "sha256": "e42c004dfd682c191f0e44bf5639085090f5359167e3c7f8f1337ad2cb698f21",
+  "changelog": "## 0.9.1 — 2026-12-23 — MOGEOSH Connect: мультиплексированный relay и автопродление грантов\n- Android: транспорт Relay переведён на OkHttp WebSocket (TLS, ping/pong, close handshake) и yamux-мультиплексирование; один WSS на профиль, независимые потоки с окнами 256 KiB и backpressure.\n- Автоматическое продление короткоживущих relay-грантов по ключу устройства AndroidKeyStore (challenge-response), без зависимости от старого гранта; исправлено восстановление mTLS-идентичности после холодного перезапуска.\n- Relay/Companion: `-state-file` для персистентности доверенных ключей и грантов, переживание перезапуска relay; revoke удаляет грант и устройство, отозванное устройство не может продлиться.\n- Проверено локально: 6 параллельных API-запросов через один WSS, холодный перезапуск, рестарт relay, истечение гранта и отзыв; production relay развёрнут на VDS с TLS Let's Encrypt.\n- Ограничения: удалённое сопряжение через Telegram, автоматическая настройка Companion без CLI, WebRTC/coturn, автовыбор LAN→P2P→TURN→WSS и реальный SSE-тест ещё не реализованы.",
+  "releaseNotesUrl": "https://github.com/Mogeosh/intelligence-releases/releases/tag/v0.9.1",
   "signingCertificateSha256": "640e67736939d9e2f277339152a20ca180c124822f45d23edc80faf73fef398d",
-  "signature": "MEUCIQDXr2LGmyJ/Mhdpd/kVAxyOtshAG1mEVjbvQwa+NYKEAwIgUMqs204DdLxG1LJFr7AmMAogJ7JrjHKt/MeCgbOH1f0="
+  "signature": "MEQCIFPNGbViEDyv5vsQJZOz/S8PgbdF6BspiXTTEU5OvhaMAiBYjAcVAKkKHBAQc0AdbM/tTh66gQBV4pHTmtcctGNWIg=="
 }
