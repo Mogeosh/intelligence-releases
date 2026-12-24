@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "applicationId": "dev.mogeosh.intelligence",
-  "versionName": "0.9.3",
-  "versionCode": 43,
+  "versionName": "0.9.4",
+  "versionCode": 44,
   "channel": "dev",
-  "publishedAt": "2026-12-24T10:52:29Z",
+  "publishedAt": "2026-12-24T11:54:04Z",
   "minSdk": 31,
-  "apkUrl": "apk/intelligence-0.9.3-43.apk",
-  "apkSize": 49919044,
-  "sha256": "20739f072d0e436eb0c49b841503753c7715ae97ef8a64c97dbcf900bd1eb210",
-  "changelog": "## 0.9.3 — 2026-12-24 — Relay-only первичное сопряжение\n- Companion: удалённое приглашение формируется только с публичным relay-маршрутом; приватные LAN-IP не попадают в QR.\n- Companion: при недоступности relay приглашение не создаётся, а не подменяется LAN-вариантом.\n- Companion: виртуальные/туннельные интерфейсы исключаются из LAN-обнаружения; при отсутствии LAN используется relay.\n- Android: при варианте 3 обязателен relay-грант; без него подключение по частному IP не выполняется.\n- Совместимость mTLS, Android Keystore, SAS, TTL и подтверждения владельцем сохранена.",
-  "releaseNotesUrl": "https://github.com/Mogeosh/intelligence-releases/releases/tag/v0.9.3",
+  "apkUrl": "apk/intelligence-0.9.4-44.apk",
+  "apkSize": 49935428,
+  "sha256": "7d586c2042dd6452725c5ce4fd65fa8837cd466c73ddf08be844559b4c91728e",
+  "changelog": "## 0.9.4 — 2026-12-24 — Подключение и Spectrum\n- Новые приглашения не конкурируют с подключёнными устройствами. Проверка SAS на телефоне, понятные ошибки подключения и восстановление связи через защищённый маршрут.\n- Adaptive Ambient переходит в покой на статичных экранах, текст ответов обновляется порциями при быстром потоке.\n- Акценты и категории файлов собраны в сегменты; ручной цвет виден во время настройки.",
+  "releaseNotesUrl": "https://github.com/Mogeosh/intelligence-releases/releases/tag/v0.9.4",
   "signingCertificateSha256": "640e67736939d9e2f277339152a20ca180c124822f45d23edc80faf73fef398d",
-  "signature": "MEYCIQD/rkVwZgMs2Q1xi7TblJvDGlUnai5UJ54kGZEAE74KVQIhAJxpW44mSIrIxuI2f4c7xATpt+55buA6nF5vgBlf4stf"
+  "signature": "MEYCIQCUyRhrXI/lbZFBmbR/lm/lmndeTFlQ7RNdtXQb48j/tQIhAJahn1NZvwg5jCE5mPF24VtNogHcxhpl//ZpvlECG+Al"
 }
